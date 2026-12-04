@@ -1,0 +1,74 @@
+<svg width="420px" height="280px" viewBox="0 0 420 280" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+      <radialGradient id="giftGradient" cx="50%" cy="50%" fx="50%" fy="50%" r="69.65%" gradientTransform="translate(0.5, 0.5), scale(0.6667, 1), rotate(90), translate(-0.5, -0.5)">
+        <stop stop-color="#a35e66" offset="0%"></stop>
+        <stop stop-color="#6d414a" offset="100%"></stop>
+      </radialGradient>
+      <filter id="patternColorFilter">
+        <feFlood id="giftGradienPatternColor" flood-color="#340307"></feFlood>
+        <feComposite in2="SourceGraphic" operator="in"></feComposite>
+      </filter>
+      <g id="fullPattern">
+        <g opacity="0.212890625" transform="translate(140.5761, 13.79)">
+          <use xlink:href="#giftPattern" transform="scale(0.3)"></use>
+        </g>
+        <g opacity="0.212890625" transform="translate(249.465, 13.79)">
+          <use xlink:href="#giftPattern" transform="scale(0.3)"></use>
+        </g>
+        <g opacity="0.223865327" transform="translate(291.8539, 102.7918)">
+          <use xlink:href="#giftPattern" transform="scale(0.3)"></use>
+        </g>
+        <g opacity="0.223865327" transform="translate(98.1872, 102.7918)">
+          <use xlink:href="#giftPattern" transform="scale(0.3)"></use>
+        </g>
+        <g opacity="0.221633185" transform="translate(276.2551, 176.2043)">
+          <use xlink:href="#giftPattern" transform="scale(0.277)"></use>
+        </g>
+        <g opacity="0.123046875" transform="translate(196.144, 188.6412)">
+          <use xlink:href="#giftPattern" transform="scale(0.277)"></use>
+        </g>
+        <g opacity="0.221633185" transform="translate(116.0329, 176.2043)">
+          <use xlink:href="#giftPattern" transform="scale(0.277)"></use>
+        </g>
+        <g opacity="0.189569382" transform="translate(355.0988, 79.3286)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.260904948" transform="translate(292.0988, 52.1228)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.146437872" transform="translate(334.0988, 17.5326)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.153087798" transform="translate(198.7654, -5.7866)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.145321801" transform="translate(63.4321, 17.5326)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.260904948" transform="translate(105.4321, 52.1228)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.165899368" transform="translate(42.4321, 79.3286)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.165899368" transform="translate(72.7654, 155.8935)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.10500372" transform="translate(49.4321, 205.6413)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.10500372" transform="translate(344.2099, 205.6413)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+        <g opacity="0.152669271" transform="translate(337.2099, 155.8935)">
+          <use xlink:href="#giftPattern" transform="scale(0.2247)"></use>
+        </g>
+      </g>
+      <image id="giftPattern" x="0" y="0" width="100" height="100" xlink:href="data:image/webp;base64,UklGRigEAABXRUJQVlA4WAoAAAAQAAAAfwAAfwAAQUxQSLwDAAABoAVJtmnbGlvXtm3btm3btm3btm3bts1ja+8d49731ll7zTl7fd2fiJgA+pc9RsVRS3acObmkf1W7GSUbfCGMo/eansBsau2PZA9/1zSVRg/YQFdf86jwgI11tzSJhKvdbLRXIlNo+oMFrkCUoWbPmdsOHj935fbdk5tm9a1+iIW60mGJUX3KCS+WvCeQdL2PhLCCR1DEbHPOzWr6Y8i9wo/VjQWg0D43q5xBuRJHWfGCiqXeycpnUco2JJDVT6pShacM0GlTxzHPzQhfkbJZ7zLG/cq0CWSQ4xWJuYFhllQjyTWG6W1RItMrxrmNVCz6k4G2VaFOMCPNokALJ0PNKF+9KMbaTLqq4Qx2s2xlQhhtUGy5ivgz3lZS5fJmwMdkSviaEUcllcdynDF3l2c6gz4nTVNG7UohSb5gWNxHjkTvGPdlOfYwcHdKGZoy9NYSJPmFba0E2xj7B3H1GX0qUTG/QDnXob+vZ7VEDWCgzj5E1MyzUYJi/UDSiYgolWe7BA1loNvo/0k8eyAmzm8gYck0Knr2W8xQBrqGNGd75rYLeYWkskYcP884vYgyjDSJxlQ2sKiIdUhcjv9VchlRSkCcICRcgIgq+LCRZQW0Z6h3C+aYEcmGVhCwG4ve+1P366skwAtTWCciGq2rjHGFGbKzARFRQqeerMYNxzSYNK/riWfcKUivbFpndYSS8T6QmpD2DR0fjEvJiL9TtF91XDKuMqT10eRlnQuN6wepWTTD9LQ3bjmkYlq2V3ryGncUUm6tXqwz1GrcDUhFNJL+1HOdjH8NadT/Yt9kvRME+EB6GZsow1nWXdA4iwsSPxu3PIx1fyTjHWyOiwXYTKKKAIs5eNkEkDnMIJFOM3CmF+JlBvtI6DMzqCjmogk8IbF7TKCroPn4XtkE9cLXmARXgXeNRKeDV0oY+YPbR+LPYovMJsF0bNNJwgbQHjtkSOwEFlmIpLwKbALJORLXfZsk+WBF5CNZP6EaRdKuAHWI5K2O6Uk8iSwfEXlnIpnHA4qqSFKndeLpRZIfgbOcZC+FZptFOjqBZbeV5G8CZa+NFMyNZKWFVMwEZDypmRNGaDtStCCKtwVI1VIg9iUkZctB8G5FChdHsDs5qZxTvdvlSW17hGJvWpLy15W60tBC6rdRx2d1MYJo3aPP+erMoSs+Mvhtq2snlLbxXzXCH27oWzIW/T9jk2knfwsIOD60iIWgWnNXrVsmq5U8TVy0+ag1Zx9+Cowu8tvD02sH10hLpmtNkjZN6pQpEtI/4lZQOCBGAAAAcAYAnQEqgACAAD5RKJJHI6KhoSCIAHAKCWlu4XSQAE9tiLxBUc9sReIKjntiLxBUc9sReIKjntiLxBNgAP7/tfQAAAAAAA=="></image>
+    </defs>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+      <rect x="0" y="0" width="420" height="280" fill="url(#giftGradient)"></rect>
+      <use xlink:href="#fullPattern" filter="url(#patternColorFilter)"></use>
+      
+    </g>
+  </svg>

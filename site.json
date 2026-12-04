@@ -1,0 +1,10 @@
+{
+  "description": "Показывает профиль пользователя с аватаром, именем и датой первого входа, а также помогает искать NFT-подарки.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
